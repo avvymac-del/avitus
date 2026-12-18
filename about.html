@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMILE FRUIT JUICE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <img src="logo.png" alt="logo" id="logo" loading="lazy">
+            </div>
+            <div class="nav">
+                <nav>
+                    <a href="home.html" class="sign up">Home</a>
+                    <a href="product.html" class="product">product</a>
+                    <a href="#" active ><button id="openbtn">signup</button> </a>
+                    <input type="range" name="color" id="color" min="0" max="1" value="0" onclick="color()">
+                    
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="cart">
+            <div class="cartbox">
+                <img src="cart.png" alt="cart" loading="lazy">
+                <p id="idadi"></p>
+            </div>
+        </div>
+        <h1 style="text-align: center;">About Us</h1>
+        <div class="organization">
+            <div class="orgcaption">
+                <h2><em>Smile Fruit Juice</em>
+                </h2>
+                <b>happiness, Enjoymet <br>
+                for Daily <br>
+                smile keeping😁</b>
+            </div>
+            <div class="ceo">
+                <div class="ceoimg">
+                    <img src="ceo.jpg" alt="" loading="lazy">
+                    <caption>Mr.Avitus <br> Mukyanuzi (CEO)
+                    </caption>
+                </div>
+                <div>
+                    <p>Smile Fruit juice Bar
+                    was founded in <strong>2022</strong> by  <abbr title="Honorable">Hon:</abbr>Avitus Mukyanuzi Geraldus <br>
+                    who is till now the Head of the 
+                    organization </p>
+                </div>
+            </div>
+        </div>
+        <h1 style="text-align: center;">Staff team</h1>
+        <div class="staff">
+            <div>
+                <img src="staff1.jpg" alt="" class="staff1">
+                <caption>Mr Kelvin Mwendwa <br>
+                (Top Manager)</caption>
+            </div>
+            <div>
+                <img src="staff2.jpg" alt="" class="staff2">
+                <caption><abbr title="Engeneer">Eng</abbr>.Jovitha Onesmo <br>
+                (Maintainance Engeneer)</caption>
+            </div>
+            <div>
+                <img src="staff3.jpg" alt="" class="staff3">
+                <caption>Mr.Ambrose Mashamba <br>
+                ( Chief Accountant)</caption>
+            </div>
+            <div>
+                <img src="staff4.jpg" alt="" class="staff4">
+                <caption>Mrs.Adelina Philip <br>
+                    (Hospitality & Bursor)
+                </caption>
+            </div>
+            <div>
+                <img src="staff5.jpg" alt="" class="staff5">
+                <caption>Mr. john Okello <br>
+                (External Affairs)</caption>
+            </div>
+        </div>
+        <div class="comment2">
+            <h2>Visit Smile Fruit Juice Bar <br>
+            for various flavours <br>
+            Tomake your life better, <br>
+             and simple</h2>
+        </div>
+        <div class="prodnav">
+            <a href="product.html#popular">Popular</a>
+            <a href="product.html#mango">Mango</a>
+            <a href="product.html#avocado">Avocado</a>
+            <a href="product.html#pineaple">Pineaple</a>
+            <a href="product.html#passion">Passion</a>
+            <a href="product.html#orange">Orange</a>
+            <a href="product.html#strobery">Strobery</a>
+            <a href="product.html#mixture">Mixture</a>
+        </div>
+        <div class="priority">
+            <div>
+                <h1>Bettter flavour</h1>
+            </div>
+            <div id="rev">
+                <h1>Strong smile</h1>
+            </div>
+            <div>
+                <h1>Health</h1>
+            </div>
+            <div id="rev">
+                <h1>Responsiveness</h1>
+            </div>
+        </div>
+        <dialog id="dialog">
+            <div>
+                <fieldset>
+                    <legend> Regirster Here </legend>
+                    <form action="#">
+                        <div class="form">
+                            <h1>Become a family;</h1>
+                            <input type="text" name="full_name" id="full_name" placeholder="Full Name" required pattern="[A-Z' 'a-z]{1,}" title="use Alphabets(A-Z/a-z) to Write your Full name please"/>
+                            
+                            <input type="text" name="username" id="username" placeholder="UserName"/>
+                            <input type="phone" name="phone_number" id="phonenumber" placeholder="Phone:" pattern="[0-9]{10}" title="Enter ten Valid digits pleas">
+                            <input type="email" name="email" id="email" pattern="[A-Za-z0-9]+@gmail.com{8,}" title="Enter valid @gmail" required placeholder="@gmail Email:"/>
+                            <input type="password" name="password" id="password" required placeholder="Password"/>
+                            <div>
+                                </label>location:
+                                    <select name="location" id="location">
+                                        <option value="kigamboni">Kigamboni</option>
+                                        <option value="ilala">Ilala</option>
+                                        <option value="mbezi">Mbezi</option>
+                                        <option value="karikoo">Kariakoo</option>
+                                        
+                                    </select>
+                                </label>
+                            </div>
+                            <div style="display: flex;">
+                                <label for="gender">Gender:</label>
+                                <label for="male"><input type="radio" name="gender" id="male"> Male</label>
+                                <label for="female"><input type="radio" name="gender" id="female"> Female</label>
+                            </div>
+                            <div id="buttons">
+                                <button id="submit" type="submit">Submit</button>
+                                <div>
+                                    <button name="exit" id="exit">Exit</button>
+                                    <button name="login" id="loginbtn" type="button">Login</button>
+                                    
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </form>
+                </fieldset>
+            </div>
+        </dialog>
+        <dialog id="login">
+            <form action="#" class="loginform">
+                <h1>Welcome Back</h1>
+                <input type="email" name="email" id="email" placeholder="Email">
+                <input type="password" name="password" id="password" placeholder="Password">
+                
+                <button name="exit" id="go">Exit</button>
+                <button type="submit">Login</button>
+        
+            </form>
+
+        </dialog>
+        <dialog id="cartpage">
+            <h1>your cart🛒</h1>
+            <div class="selected">
+                <div id="selected">
+                    <div >
+                        <div class="imoge"><img src="animation.webp" alt="" class="prod"></div>
+                        <div id="info">
+                            <p id="prod_name">sprobery juice</p>
+                            <p id="price">500/=</p>
+                            <div id="quantity">
+                                <div id="mi">-</div>
+                                <input type="number" min="1" value="1">
+                                <div id="plus">+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="selected">
+                    <div>
+                        <div class="imoge"><img src="avocado5.png" alt="" class="prod"></div>
+                        <div id="info">
+                            <p id="prod_name">Mango juice</p>
+                            <p id="price">500/=</p>
+                            <div id="quantity">
+                                <div id="minus">-</div>
+                                <input type="number" min="1" value="1">
+                                <div id="plus">+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div><div id="selected">
+                    <div>
+                        <div class="imoge"><img src="mango3.png" alt="" class="prod"></div>
+                        <div id="info">
+                            <p id="prod_name">Mango juice</p>
+                            <p id="price">500/=</p>
+                            <div id="quantity">
+                                <div id="minus">-</div>
+                                <input type="text" value="1" id="qty">
+                                <div id="plus">+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="bill">
+                <div id="pay">
+                    <h2>Menu:</h2>
+                    <p id="no_selected">bidhaa:14</p>
+                    <p id="tolal"> Jumla:23000/=</p>
+                    <button id="buy">Pay to Buy</button>
+                </div>
+                <div class="order">
+                    <button id="order">Make Order</button>
+                    <button id="cancel">Cancel</button>
+                </div>
+            </div>
+        </dialog>
+    </main>
+    <footer>
+        <div class="comment">
+            <h3 style="color: rgb(2, 70, 2);">contact us:</h3>
+            <input type="text" name="comment" placeholder="comment here!">
+            <button>submit</button>
+        </div>
+        <div>
+           <address>
+            <h2>physically:</h2>
+            <P>Org:SMILE FRUIT JUICE,</P>
+            <P>Location: KIGAMBONI, STONE TOWN;</P>
+            <P>Phone: <a href="tel:0698402700">0698402700</a></P>
+            <p>Email: <a href="mailto:avitusmukyanuzi@gmail.com">smileFruitJuice@gmail.com</a></p>
+           </address> 
+        </div>
+        <div class="socialmedia">
+            <h2>social media:</h2>
+            <a href="#" target="_blank"><img src="facebook.png" alt="facebook" loading="lazy">@SmilleFruitJuice</a>
+            <a href="#" target="_blank"><img src="instagram.png" alt="instagram" loading="lazy">@SmilleFruitJuice</a>
+            <a href="#" target="_blank"><img src="whatsapp.png" alt="twitter" loading="lazy">@SmilleFruitJuice</a>
+            <a href="#" target="_blank"><img src="email.png" alt="email" loading="lazy">@SmilleFruitJuice</a>
+        </div>
+    </footer>
+    <script src="js.js">
+    </script>
+    
+</body>
+</html>
